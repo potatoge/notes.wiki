@@ -1,4 +1,4 @@
-## 安装 [[acme.sh](http://acme.sh/)](http://acme.sh/)
+## 安装 
 
 #### acme证书指南
 
