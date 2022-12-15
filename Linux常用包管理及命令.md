@@ -1,3 +1,7 @@
+
+
+
+```php
 # 从软件源同步最新的软件信息并缓存到本地 
 apt update 
 # 安装指定的包，并同时安装其依赖的其他包。 
@@ -20,3 +24,5 @@ apt autoremove
 apt clean 
 # 类似clean，但删除的是过期的包（即已不能下载或者是无用的包） 
 apt autoclean 
+```
+
